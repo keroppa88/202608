@@ -1176,8 +1176,14 @@
         "closeDrawdown": -7.5101
       },
       "100": {
-        "status": "pending",
-        "observations": 97
+        "status": "complete",
+        "entryDate": "2026-07-21",
+        "endDate": "2026-12-16",
+        "entry": 64544.05078125,
+        "maxRise": 9.6904,
+        "maxLoss": -12.561,
+        "endReturn": -10.0876,
+        "closeDrawdown": -20.1564
       }
     }
   },
@@ -1207,7 +1213,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 93
+        "observations": 98
       }
     }
   },
@@ -1237,7 +1243,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 88
+        "observations": 93
       }
     }
   },
@@ -1267,7 +1273,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 83
+        "observations": 88
       }
     }
   },
@@ -1297,7 +1303,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 79
+        "observations": 84
       }
     }
   },
@@ -1327,7 +1333,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 74
+        "observations": 79
       }
     }
   },
@@ -1357,7 +1363,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 69
+        "observations": 74
       }
     }
   },
@@ -1387,7 +1393,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 64
+        "observations": 69
       }
     }
   },
@@ -1417,7 +1423,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 59
+        "observations": 64
       }
     }
   },
@@ -1447,7 +1453,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 54
+        "observations": 59
       }
     }
   },
@@ -1477,7 +1483,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 52
+        "observations": 57
       }
     }
   },
@@ -1507,7 +1513,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 47
+        "observations": 52
       }
     }
   },
@@ -1537,7 +1543,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 42
+        "observations": 47
       }
     }
   },
@@ -1567,7 +1573,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 38
+        "observations": 43
       }
     }
   },
@@ -1597,7 +1603,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 33
+        "observations": 38
       }
     }
   },
@@ -1627,7 +1633,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 28
+        "observations": 33
       }
     }
   },
@@ -1657,7 +1663,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 24
+        "observations": 29
       }
     }
   },
@@ -1676,12 +1682,18 @@
         "closeDrawdown": -8.006
       },
       "20": {
-        "status": "pending",
-        "observations": 19
+        "status": "complete",
+        "entryDate": "2026-11-16",
+        "endDate": "2026-12-14",
+        "entry": 61348.2109375,
+        "maxRise": 1.3197,
+        "maxLoss": -8.006,
+        "endReturn": -4.3435,
+        "closeDrawdown": -8.006
       },
       "100": {
         "status": "pending",
-        "observations": 19
+        "observations": 24
       }
     }
   },
@@ -2862,8 +2874,14 @@
         "closeDrawdown": -2.7931
       },
       "100": {
-        "status": "pending",
-        "observations": 95
+        "status": "complete",
+        "entryDate": "2026-07-21",
+        "endDate": "2026-12-18",
+        "entry": 3944.79,
+        "maxRise": 6.9844,
+        "maxLoss": -6.9089,
+        "endReturn": -2.5454,
+        "closeDrawdown": -12.4602
       }
     }
   },
@@ -2893,7 +2911,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 91
+        "observations": 96
       }
     }
   },
@@ -2923,7 +2941,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 86
+        "observations": 91
       }
     }
   },
@@ -2953,7 +2971,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 81
+        "observations": 86
       }
     }
   },
@@ -2983,7 +3001,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 77
+        "observations": 82
       }
     }
   },
@@ -3013,7 +3031,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 73
+        "observations": 78
       }
     }
   },
@@ -3043,7 +3061,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 68
+        "observations": 73
       }
     }
   },
@@ -3073,7 +3091,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 63
+        "observations": 68
       }
     }
   },
@@ -3103,7 +3121,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 58
+        "observations": 63
       }
     }
   },
@@ -3133,7 +3151,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 54
+        "observations": 59
       }
     }
   },
@@ -3163,7 +3181,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 52
+        "observations": 57
       }
     }
   },
@@ -3193,7 +3211,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 47
+        "observations": 52
       }
     }
   },
@@ -3223,7 +3241,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 42
+        "observations": 47
       }
     }
   },
@@ -3253,7 +3271,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 38
+        "observations": 43
       }
     }
   },
@@ -3283,7 +3301,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 33
+        "observations": 38
       }
     }
   },
@@ -3313,7 +3331,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 28
+        "observations": 33
       }
     }
   },
@@ -3343,7 +3361,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 24
+        "observations": 29
       }
     }
   },
@@ -3362,12 +3380,18 @@
         "closeDrawdown": -7.0448
       },
       "20": {
-        "status": "pending",
-        "observations": 19
+        "status": "complete",
+        "entryDate": "2026-11-16",
+        "endDate": "2026-12-14",
+        "entry": 3952.68,
+        "maxRise": 0.842,
+        "maxLoss": -7.0947,
+        "endReturn": -3.4741,
+        "closeDrawdown": -7.0448
       },
       "100": {
         "status": "pending",
-        "observations": 19
+        "observations": 24
       }
     }
   },
@@ -4548,8 +4572,14 @@
         "closeDrawdown": -2.9254
       },
       "100": {
-        "status": "pending",
-        "observations": 98
+        "status": "complete",
+        "entryDate": "2026-07-27",
+        "endDate": "2026-12-15",
+        "entry": 52173.421875,
+        "maxRise": 4.9276,
+        "maxLoss": -8.5609,
+        "endReturn": -8.5482,
+        "closeDrawdown": -12.2092
       }
     }
   },
@@ -4579,7 +4609,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 93
+        "observations": 98
       }
     }
   },
@@ -4609,7 +4639,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 88
+        "observations": 93
       }
     }
   },
@@ -4639,7 +4669,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 83
+        "observations": 88
       }
     }
   },
@@ -4669,7 +4699,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 78
+        "observations": 83
       }
     }
   },
@@ -4699,7 +4729,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 73
+        "observations": 78
       }
     }
   },
@@ -4729,7 +4759,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 68
+        "observations": 73
       }
     }
   },
@@ -4759,7 +4789,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 64
+        "observations": 69
       }
     }
   },
@@ -4789,7 +4819,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 59
+        "observations": 64
       }
     }
   },
@@ -4819,7 +4849,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 54
+        "observations": 59
       }
     }
   },
@@ -4849,7 +4879,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 49
+        "observations": 54
       }
     }
   },
@@ -4879,7 +4909,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 44
+        "observations": 49
       }
     }
   },
@@ -4909,7 +4939,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 39
+        "observations": 44
       }
     }
   },
@@ -4939,7 +4969,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 34
+        "observations": 39
       }
     }
   },
@@ -4969,7 +4999,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 29
+        "observations": 34
       }
     }
   },
@@ -4999,7 +5029,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 24
+        "observations": 29
       }
     }
   },
@@ -5018,12 +5048,18 @@
         "closeDrawdown": -7.8821
       },
       "20": {
-        "status": "pending",
-        "observations": 19
+        "status": "complete",
+        "entryDate": "2026-11-16",
+        "endDate": "2026-12-14",
+        "entry": 52267.05859375,
+        "maxRise": 0.1089,
+        "maxLoss": -8.1661,
+        "endReturn": -7.2082,
+        "closeDrawdown": -7.8821
       },
       "100": {
         "status": "pending",
-        "observations": 19
+        "observations": 24
       }
     }
   },
@@ -6204,8 +6240,14 @@
         "closeDrawdown": -12.124
       },
       "100": {
-        "status": "pending",
-        "observations": 98
+        "status": "complete",
+        "entryDate": "2026-07-27",
+        "endDate": "2026-12-15",
+        "entry": 11888.900390625,
+        "maxRise": 12.2893,
+        "maxLoss": -31.6233,
+        "endReturn": -25.6433,
+        "closeDrawdown": -36.3844
       }
     }
   },
@@ -6235,7 +6277,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 93
+        "observations": 98
       }
     }
   },
@@ -6265,7 +6307,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 88
+        "observations": 93
       }
     }
   },
@@ -6295,7 +6337,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 83
+        "observations": 88
       }
     }
   },
@@ -6325,7 +6367,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 78
+        "observations": 83
       }
     }
   },
@@ -6355,7 +6397,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 73
+        "observations": 78
       }
     }
   },
@@ -6385,7 +6427,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 68
+        "observations": 73
       }
     }
   },
@@ -6415,7 +6457,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 64
+        "observations": 69
       }
     }
   },
@@ -6445,7 +6487,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 59
+        "observations": 64
       }
     }
   },
@@ -6475,7 +6517,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 54
+        "observations": 59
       }
     }
   },
@@ -6505,7 +6547,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 49
+        "observations": 54
       }
     }
   },
@@ -6535,7 +6577,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 44
+        "observations": 49
       }
     }
   },
@@ -6565,7 +6607,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 39
+        "observations": 44
       }
     }
   },
@@ -6595,7 +6637,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 34
+        "observations": 39
       }
     }
   },
@@ -6625,7 +6667,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 29
+        "observations": 34
       }
     }
   },
@@ -6655,7 +6697,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 24
+        "observations": 29
       }
     }
   },
@@ -6674,12 +6716,18 @@
         "closeDrawdown": -13.1795
       },
       "20": {
-        "status": "pending",
-        "observations": 19
+        "status": "complete",
+        "entryDate": "2026-11-16",
+        "endDate": "2026-12-14",
+        "entry": 9685.0302734375,
+        "maxRise": 4.3867,
+        "maxLoss": -16.0639,
+        "endReturn": -8.2493,
+        "closeDrawdown": -13.1795
       },
       "100": {
         "status": "pending",
-        "observations": 19
+        "observations": 24
       }
     }
   },
@@ -7860,8 +7908,14 @@
         "closeDrawdown": -2.0237
       },
       "100": {
-        "status": "pending",
-        "observations": 98
+        "status": "complete",
+        "entryDate": "2026-07-27",
+        "endDate": "2026-12-15",
+        "entry": 7464.2001953125,
+        "maxRise": 5.0953,
+        "maxLoss": -7.7911,
+        "endReturn": -7.6464,
+        "closeDrawdown": -11.8363
       }
     }
   },
@@ -7891,7 +7945,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 93
+        "observations": 98
       }
     }
   },
@@ -7921,7 +7975,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 88
+        "observations": 93
       }
     }
   },
@@ -7951,7 +8005,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 83
+        "observations": 88
       }
     }
   },
@@ -7981,7 +8035,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 78
+        "observations": 83
       }
     }
   },
@@ -8011,7 +8065,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 73
+        "observations": 78
       }
     }
   },
@@ -8041,7 +8095,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 68
+        "observations": 73
       }
     }
   },
@@ -8071,7 +8125,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 64
+        "observations": 69
       }
     }
   },
@@ -8101,7 +8155,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 59
+        "observations": 64
       }
     }
   },
@@ -8131,7 +8185,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 54
+        "observations": 59
       }
     }
   },
@@ -8161,7 +8215,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 49
+        "observations": 54
       }
     }
   },
@@ -8191,7 +8245,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 44
+        "observations": 49
       }
     }
   },
@@ -8221,7 +8275,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 39
+        "observations": 44
       }
     }
   },
@@ -8251,7 +8305,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 34
+        "observations": 39
       }
     }
   },
@@ -8281,7 +8335,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 29
+        "observations": 34
       }
     }
   },
@@ -8311,7 +8365,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 24
+        "observations": 29
       }
     }
   },
@@ -8330,12 +8384,18 @@
         "closeDrawdown": -8.0329
       },
       "20": {
-        "status": "pending",
-        "observations": 19
+        "status": "complete",
+        "entryDate": "2026-11-16",
+        "endDate": "2026-12-14",
+        "entry": 7513.97998046875,
+        "maxRise": 0.0216,
+        "maxLoss": -8.4019,
+        "endReturn": -7.0455,
+        "closeDrawdown": -8.0329
       },
       "100": {
         "status": "pending",
-        "observations": 19
+        "observations": 24
       }
     }
   },
@@ -9516,8 +9576,14 @@
         "closeDrawdown": -3.1433
       },
       "100": {
-        "status": "pending",
-        "observations": 98
+        "status": "complete",
+        "entryDate": "2026-07-27",
+        "endDate": "2026-12-15",
+        "entry": 25236.189453125,
+        "maxRise": 9.8532,
+        "maxLoss": -10.7908,
+        "endReturn": -8.4393,
+        "closeDrawdown": -18.0511
       }
     }
   },
@@ -9547,7 +9613,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 93
+        "observations": 98
       }
     }
   },
@@ -9577,7 +9643,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 88
+        "observations": 93
       }
     }
   },
@@ -9607,7 +9673,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 83
+        "observations": 88
       }
     }
   },
@@ -9637,7 +9703,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 78
+        "observations": 83
       }
     }
   },
@@ -9667,7 +9733,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 73
+        "observations": 78
       }
     }
   },
@@ -9697,7 +9763,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 68
+        "observations": 73
       }
     }
   },
@@ -9727,7 +9793,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 64
+        "observations": 69
       }
     }
   },
@@ -9757,7 +9823,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 59
+        "observations": 64
       }
     }
   },
@@ -9787,7 +9853,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 54
+        "observations": 59
       }
     }
   },
@@ -9817,7 +9883,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 49
+        "observations": 54
       }
     }
   },
@@ -9847,7 +9913,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 44
+        "observations": 49
       }
     }
   },
@@ -9877,7 +9943,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 39
+        "observations": 44
       }
     }
   },
@@ -9907,7 +9973,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 34
+        "observations": 39
       }
     }
   },
@@ -9937,7 +10003,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 29
+        "observations": 34
       }
     }
   },
@@ -9967,7 +10033,7 @@
       },
       "100": {
         "status": "pending",
-        "observations": 24
+        "observations": 29
       }
     }
   },
@@ -9986,12 +10052,18 @@
         "closeDrawdown": -8.9952
       },
       "20": {
-        "status": "pending",
-        "observations": 19
+        "status": "complete",
+        "entryDate": "2026-11-16",
+        "endDate": "2026-12-14",
+        "entry": 24853.349609375,
+        "maxRise": 0.3471,
+        "maxLoss": -9.4166,
+        "endReturn": -6.2149,
+        "closeDrawdown": -8.9952
       },
       "100": {
         "status": "pending",
-        "observations": 19
+        "observations": 24
       }
     }
   }
