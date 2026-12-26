@@ -2,9 +2,9 @@
   "version": "weekly-v1-c0cb345f448c",
   "implementationHash": "b1dd104f0823351157a6a72f84b2f1488af4a295b787261bcccb4994dd42a297",
   "model": "jev-1.13.0",
-  "generatedAt": "2026-12-19T05:55:05.660Z",
-  "from": "2021-12-24",
-  "through": "2026-12-18",
+  "generatedAt": "2026-12-26T06:58:15.917Z",
+  "from": "2021-12-31",
+  "through": "2026-12-25",
   "expected": 1566,
   "completed": 296,
   "methodology": {
@@ -293,25 +293,25 @@
             "center": null,
             "lower": null,
             "upper": null,
-            "n": 33,
-            "pending": 17,
+            "n": 34,
+            "pending": 16,
             "missing": 0,
-            "winRate": 75.7576,
+            "winRate": 73.5294,
             "insufficient": false,
             "maxRise": {
-              "mean": 23.519,
-              "median": 26.7064
+              "mean": 23.0815,
+              "median": 26.1649
             },
             "maxLoss": {
-              "mean": -7.0226,
-              "median": -5.3027
+              "mean": -7.21,
+              "median": -5.4665
             },
             "endReturn": {
-              "mean": 12.8707,
-              "median": 16.7488
+              "mean": 12.3048,
+              "median": 16.7142
             },
             "closeDrawdown": {
-              "mean": -15.2789,
+              "mean": -15.4224,
               "median": -15.1067
             }
           },
@@ -696,25 +696,25 @@
             "center": null,
             "lower": null,
             "upper": null,
-            "n": 33,
-            "pending": 17,
+            "n": 34,
+            "pending": 16,
             "missing": 0,
-            "winRate": 84.8485,
+            "winRate": 82.3529,
             "insufficient": false,
             "maxRise": {
-              "mean": 11.3315,
-              "median": 11.3991
+              "mean": 11.1297,
+              "median": 11.2076
             },
             "maxLoss": {
-              "mean": -4.355,
-              "median": -3.6962
+              "mean": -4.4945,
+              "median": -3.7154
             },
             "endReturn": {
-              "mean": 6.9151,
-              "median": 8.1715
+              "mean": 6.6284,
+              "median": 8.1208
             },
             "closeDrawdown": {
-              "mean": -8.8408,
+              "mean": -8.9473,
               "median": -11.482
             }
           },
@@ -1099,26 +1099,26 @@
             "center": null,
             "lower": null,
             "upper": null,
-            "n": 33,
-            "pending": 16,
+            "n": 34,
+            "pending": 15,
             "missing": 0,
-            "winRate": 84.8485,
+            "winRate": 82.3529,
             "insufficient": false,
             "maxRise": {
-              "mean": 8.6754,
-              "median": 7.3476
+              "mean": 8.5309,
+              "median": 7.1757
             },
             "maxLoss": {
-              "mean": -4.8439,
-              "median": -4.8848
+              "mean": -4.9938,
+              "median": -5.714
             },
             "endReturn": {
-              "mean": 4.6697,
-              "median": 3.9123
+              "mean": 4.3664,
+              "median": 3.8948
             },
             "closeDrawdown": {
-              "mean": -7.5764,
-              "median": -6.6049
+              "mean": -7.7126,
+              "median": -7.1243
             }
           },
           "gte90": {
@@ -1203,25 +1203,25 @@
             "center": 72.8,
             "lower": 67.8,
             "upper": 77.8,
-            "n": 11,
-            "pending": 8,
+            "n": 12,
+            "pending": 7,
             "missing": 0,
-            "winRate": 81.8182,
+            "winRate": 75,
             "insufficient": true,
             "maxRise": {
-              "mean": 8.9719,
-              "median": 9.2119
+              "mean": 8.5378,
+              "median": 8.3938
             },
             "maxLoss": {
-              "mean": -3.7087,
-              "median": -1.5926
+              "mean": -4.2281,
+              "median": -1.8632
             },
             "endReturn": {
-              "mean": 3.2609,
-              "median": 3.8773
+              "mean": 2.5188,
+              "median": 3.7076
             },
             "closeDrawdown": {
-              "mean": -7.1027,
+              "mean": -7.5282,
               "median": -6.3351
             }
           }
@@ -1502,25 +1502,25 @@
             "center": null,
             "lower": null,
             "upper": null,
-            "n": 33,
-            "pending": 16,
+            "n": 34,
+            "pending": 15,
             "missing": 0,
-            "winRate": 69.697,
+            "winRate": 67.6471,
             "insufficient": false,
             "maxRise": {
-              "mean": 52.1339,
-              "median": 65.9568
+              "mean": 51.2139,
+              "median": 65.5592
             },
             "maxLoss": {
-              "mean": -13.6396,
-              "median": -10.5524
+              "mean": -14.0151,
+              "median": -10.7506
             },
             "endReturn": {
-              "mean": 28.1327,
-              "median": 43.8757
+              "mean": 26.9369,
+              "median": 35.8331
             },
             "closeDrawdown": {
-              "mean": -25.668,
+              "mean": -25.9832,
               "median": -28.6116
             }
           },
@@ -1905,26 +1905,26 @@
             "center": null,
             "lower": null,
             "upper": null,
-            "n": 33,
-            "pending": 16,
+            "n": 34,
+            "pending": 15,
             "missing": 0,
-            "winRate": 84.8485,
+            "winRate": 82.3529,
             "insufficient": false,
             "maxRise": {
-              "mean": 9.4436,
-              "median": 9.4959
+              "mean": 9.299,
+              "median": 9.3894
             },
             "maxLoss": {
-              "mean": -5.2832,
-              "median": -5.7149
+              "mean": -5.3716,
+              "median": -6.5448
             },
             "endReturn": {
-              "mean": 6.6095,
-              "median": 7.1769
+              "mean": 6.342,
+              "median": 6.9791
             },
             "closeDrawdown": {
-              "mean": -7.1005,
-              "median": -6.655
+              "mean": -7.2398,
+              "median": -7.2357
             }
           },
           "gte90": {
@@ -2308,25 +2308,25 @@
             "center": null,
             "lower": null,
             "upper": null,
-            "n": 33,
-            "pending": 16,
+            "n": 34,
+            "pending": 15,
             "missing": 0,
-            "winRate": 75.7576,
+            "winRate": 73.5294,
             "insufficient": false,
             "maxRise": {
-              "mean": 13.4004,
-              "median": 13.8872
+              "mean": 13.2686,
+              "median": 13.1986
             },
             "maxLoss": {
-              "mean": -8.0514,
-              "median": -8.1426
+              "mean": -8.1543,
+              "median": -8.2648
             },
             "endReturn": {
-              "mean": 7.5889,
-              "median": 10.5927
+              "mean": 7.284,
+              "median": 9.5497
             },
             "closeDrawdown": {
-              "mean": -11.5714,
+              "mean": -11.762,
               "median": -10.1824
             }
           },
