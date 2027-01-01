@@ -2,67 +2,20 @@
 
 入力は「画面に見えている文字」だけ。HTMLは見ない（CLAUDE.md）。
 
-    国債利回り  https://jp.tradingeconomics.com/bonds
-                各国の10年債。地域ごとに同じ国が繰り返し出るので重複は除く
-
-    政策金利    https://www.rakuten-sec.co.jp/web/market/data/list.html
-                4件のみ（日本 無担保コール翌日物 / 日本 公定歩合 /
-                アメリカ フェデラルファンド金利 / ユーロ 市場調整金利）
-
-どちらもタブ区切りの1行として画面に出ている。
+    ドイツ・イギリス 10年国債  CNBC の銘柄ページ（1ページに1本）
+    日本 10年国債              日経「株式」ページの 長期金利(％)
+    政策金利                   楽天証券。4件のみ
+                               （日本 無担保コール翌日物 / 日本 公定歩合 /
+                               アメリカ フェデラルファンド金利 / ユーロ 市場調整金利）
 """
 
 import re
 from datetime import date
 
-# 2026-08-11 のような日付。当日更新中の行は "03:22" と時刻だけになる
-ISO_DATE = re.compile(r"^(\d{4})-(\d{2})-(\d{2})$")
-CLOCK = re.compile(r"^\d{1,2}:\d{2}$")
-
 # 2026/08/10 のような日付（楽天）
 SLASH_DATE = re.compile(r"^(\d{4})/(\d{1,2})/(\d{1,2})")
 
 NUMBER = re.compile(r"^[+-]?[\d,]+\.?\d*$")
-
-# tradingeconomics から取る国。ここに無い国は取らない（画面の表記のまま）
-COUNTRIES = (
-    "米国",
-    "イギリス",
-    "日本",
-    "オーストラリア",
-    "ドイツ",
-    "ブラジル",
-    "ロシア",
-    "インド",
-    "カナダ",
-    "イタリア",
-    "フランス",
-    "南アフリカ",
-    "中国",
-    "スイス",
-    "メキシコ",
-    "オランダ",
-    "ニュージーランド",
-    "ポルトガル",
-    "韓国",
-    "スペイン",
-    "ギリシャ",
-    "トルコ",
-    "台湾",
-    "タイ",
-    "ベトナム",
-    "香港",
-    "インドネシア",
-    "マレーシア",
-    "パキスタン",
-    "フィリピン",
-    "ケニア",
-    "ナイジェリア",
-    "イスラエル",
-    "シンガポール",
-    "ノルウェー",
-    "フィンランド",
-)
 
 # 楽天から取る政策金利。ここに無いものは取らない
 POLICY_RATES = (
@@ -88,56 +41,90 @@ def _number(text):
     return float(text.replace(",", ""))
 
 
-def parse_bonds(text, today=None):
-    """tradingeconomics の画面から各国の10年債利回りを抜く。
+def parse_cnbc(text):
+    """CNBC の銘柄ページから利回りを抜く。
 
-    1行はこうなっている（先頭に空欄が付く）:
+    画面にはこう出ている（日付は出ない。時刻だけ）:
 
-        \t米国\t4.6910\t 0.0220\t0.07%\t0.07%\t0.52%\t0.40%\t2026-08-11
-
-    地域の節ごとに同じ国が繰り返し出るので、最初に出たものだけを採る。
+        Yield | 12:30 PM GMT
+        5.1391%
+        UNCH
+        …
+        Yield Open
+        5.1107%
+        Yield Day High
+        5.1836%
+        Yield Day Low
+        5.1106%
     """
-    today = today or date.today()
-    rows, seen = [], set()
+    lines = [ln.strip() for ln in text.split("\n") if ln.strip()]
 
-    for line in text.split("\n"):
-        c = _cells(line)
-        if len(c) != 8:
-            continue
+    def after(label):
+        for i, ln in enumerate(lines[:-1]):
+            if ln == label:
+                return _number(lines[i + 1].rstrip("%"))
+        return None
 
-        name, value, change = c[0], _number(c[1]), _number(c[2])
-        stamp = c[7]
+    for i, ln in enumerate(lines[:-2]):
+        if ln.startswith("Yield | "):
+            value = _number(lines[i + 1].rstrip("%"))
+            change = 0.0 if lines[i + 2] == "UNCH" else _number(lines[i + 2])
+            break
+    else:
+        raise ExtractError("利回りの欄が画面に無い")
 
-        # 「ヨーロッパ 価格 前日比 …」のような見出し行を外す
-        if value is None:
-            continue
+    got = {
+        "value": value,
+        "open": after("Yield Open"),
+        "high": after("Yield Day High"),
+        "low": after("Yield Day Low"),
+    }
+    lost = [k for k, v in got.items() if v is None]
+    if lost:
+        raise ExtractError(f"数字を読めない欄がある: {lost}")
+    return {**got, "change": change, "updated": ln.removeprefix("Yield | ")}
 
-        m = ISO_DATE.match(stamp)
-        if m:
-            trade_date = date(int(m.group(1)), int(m.group(2)), int(m.group(3)))
-        elif CLOCK.match(stamp):
-            # 当日ザラ場の更新。日付が出ていないので取得日を使う
-            trade_date = today
-        else:
-            continue
 
-        if name not in COUNTRIES or name in seen:
-            continue
-        seen.add(name)
+def no_trade(now, before):
+    """休場で値が動いていない画面か。before は前回取った画面（無ければ None）。"""
+    keys = ("value", "open", "high", "low")
+    if len({now[k] for k in keys}) == 1:
+        return True
+    return before is not None and all(now[k] == before[k] for k in keys)
 
-        rows.append(
-            {
-                "trade_date": trade_date.isoformat(),
-                "group": "国債利回り",
-                "name": f"{name} 10年国債",
-                "value": value,
-                "unit": "%",
-                "change": change,
-                "updated": stamp,
-            }
-        )
 
-    return rows
+def parse_nikkei_jgb(text, saved_on):
+    """日経「株式」ページから長期金利（日本の10年国債）を抜く。
+
+        長期金利(％)
+        12/30 15:23
+        2.775
+        -0.005
+
+    画面の日付には年が無い。保存した日より先にはならないので、それで年を決める。
+    """
+    lines = [ln.strip() for ln in text.split("\n") if ln.strip()]
+    for i, ln in enumerate(lines[:-3]):
+        if re.match(r"^長期金利[(（][%％][)）]$", ln):
+            break
+    else:
+        raise ExtractError("長期金利の欄が画面に無い")
+
+    m = re.match(r"^(\d{1,2})/(\d{1,2}) ", lines[i + 1])
+    value = _number(lines[i + 2])
+    if not m or value is None:
+        raise ExtractError(f"長期金利を読めない: {lines[i + 1:i + 4]}")
+
+    month, day = int(m.group(1)), int(m.group(2))
+    year = saved_on.year
+    if (month, day) > (saved_on.month, saved_on.day):
+        year -= 1
+    return {
+        "trade_date": date(year, month, day),
+        "value": value,
+        "change": _number(lines[i + 3].replace("±", "")),
+        "updated": lines[i + 1],
+    }
 
 
 def parse_policy(text, today=None):
