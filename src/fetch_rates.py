@@ -49,8 +49,9 @@ POLICY_URL = "https://www.rakuten-sec.co.jp/web/market/data/list.html"
 # 欧州の取引が始まる時刻（JST）。これ以降の値は前日の終値ではない
 EUROPE_OPEN_HOUR = 16
 
-# 日本はこの日から日経の長期金利を使う。前日までは tradingeconomics の値
-JGB_FROM = date(2026, 11, 11)
+# 日本はこの日から日経の長期金利を使う。それより前の行には触らない
+# （2026-11-10 まで tradingeconomics、11-11〜12-30 は手で入れた値）
+JGB_FROM = date(2027, 1, 1)
 
 # 政策金利の下限。これを下回ったらページの作りが変わったと疑う（実測 4）
 MIN_POLICY = 3
